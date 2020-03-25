@@ -1,6 +1,6 @@
 # DualPacks E3 1.2.0 Ender 3 Mainboard Info
 
-The DualPacks E3 1.2.0 mainboard is a replacement for the stock board on an Ender 3/ Ender 3 Pro and compatible models. It uses the same ATMEGA1284p processor as stock, with upgraded TMC2209 drivers to support all of the features of the latest silent board, plus Linear Advance support and a number other advanced features and other improvements.
+The DualPacks E3 1.2.0 mainboard is a replacement for the stock board on Ender 3/ Ender 3 Pro and compatible models. It uses the same ATMEGA1284p processor as stock, with upgraded TMC2209 drivers to support all of the features of the latest silent board, plus Linear Advance support and a number other advanced features and other improvements.
 
 - [1.2.0 Improvements](#1.2.0-improvements)
 - [FAQ](https://github.com/dualpacks/Marlin_E3_1.2.0/wiki/FAQ)
